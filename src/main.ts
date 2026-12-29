@@ -70,7 +70,7 @@ const TasksApi = HttpApiBuilder.group(Api, "tasks", (handlers) =>
 
 const Server = Layer.unwrap(Effect.gen(function* () {
   const settings = yield* Settings
-  // Every request (Orbiter polls each task every few seconds) only at debug.
+  // Every request (clients poll each task every few seconds) only at debug.
   return HttpRouter.serve(HttpApiBuilder.layer(Api).pipe(Layer.provide(TasksApi)), {
     disableLogger: settings.logLevel !== "debug",
   }).pipe(
