@@ -77,7 +77,7 @@ Set these in `.env`. The first four are required.
 | `MODEL_NAME` | | A model that accepts images. |
 | `MODEL_KEY` | | API key for the endpoint. Any value if it needs none. |
 | `VISION_SYSTEM_PROMPT` | built in | Replaces the system prompt. Keep its [answer formats](src/vision.ts). |
-| `LOCALE` | `de-DE` | Browser language. Match it, and the time zone (`TZ`), to your proxy's country. |
+| `LOCALE` | `en-US` | Browser language. Match it, and the time zone (`TZ`), to your proxy's country. |
 | `BROWSER_OS` | `windows` | The OS the browser claims to be: `windows`, `macos` or `linux`. The Docker image only has the fonts for `windows`. |
 | `BROWSER_IDLE` | `5 minutes` | Closes an unused browser after this time. |
 | `HEADLESS` | `true` | `false` shows the browser window. Not in Docker. |
