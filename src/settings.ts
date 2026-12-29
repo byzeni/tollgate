@@ -41,7 +41,7 @@ const config = Config.all({
     Config.withDefault(""),
     Config.map((prompt) => (prompt.trim() === "" ? undefined : prompt)),
   ),
-  locale: Config.String("LOCALE").pipe(Config.withDefault("de-DE")),
+  locale: Config.String("LOCALE").pipe(Config.withDefault("en-US")),
   browserOs: Config.Literals(["windows", "macos", "linux"], "BROWSER_OS").pipe(Config.withDefault("windows" as const)),
   headless: Config.Boolean("HEADLESS").pipe(Config.withDefault(true)),
   browserIdle: Config.Duration("BROWSER_IDLE").pipe(Config.withDefault(Duration.minutes(5))),

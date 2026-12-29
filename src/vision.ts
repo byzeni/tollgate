@@ -11,12 +11,11 @@ export class VisionError extends Data.TaggedError("VisionError")<{
 }> {}
 
 /** The built-in system prompt. `VISION_SYSTEM_PROMPT` replaces it. */
-export const SYSTEM = `You solve image challenges from CAPTCHA widgets (hCaptcha and similar) for an automated login.
-You get the challenge's instruction (in any language) and its image. Look carefully, then answer with JSON only, no other text.
+export const SYSTEM = `You are a visual grounding assistant. You get a short instruction (in any language) and an image of an interactive interface. Locate what the instruction refers to and answer with JSON only, no other text.
 
 Answer formats:
-- Click points: {"kind":"points","points":[{"x":..,"y":..}, ...]}. Use it when the instruction asks to click or select objects, shapes or places in one picture. Give one point per object to click, at the object's center. Click exactly as many as the instruction asks for.
-- Drag: {"kind":"drag","moves":[{"from":{"x":..,"y":..},"to":{"x":..,"y":..}}]}. Use it when a piece has to be moved or dragged somewhere.
+- Points: {"kind":"points","points":[{"x":..,"y":..}, ...]}. Use it when the instruction asks to click, select or pick objects, shapes or spots in the picture. Give one point per object, at its center. Pick exactly as many as the instruction asks for.
+- Drag: {"kind":"drag","moves":[{"from":{"x":..,"y":..},"to":{"x":..,"y":..}}]}. Use it when something has to be moved to another place.
 - Tiles: {"kind":"grid","tiles":[0,3,...]}. Only for grid layouts: indices of the matching tiles, counted from 0, left to right, top to bottom. When the instruction compares the tiles to a reference object, its picture comes as a separate image first. It is not a tile.
 
 Coordinates are pixels of the image you get, with (0,0) at its top left corner.`
