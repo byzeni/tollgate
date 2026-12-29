@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/byzeni/tollgate/compare/v0.3.3...v0.3.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* generic built-in system prompt so the model doesn't refuse ([#16](https://github.com/byzeni/tollgate/issues/16)) ([bb31b8e](https://github.com/byzeni/tollgate/commit/bb31b8e41a462d367a88958b371a0d6fdf896e0b))
+
 ## [0.3.3](https://github.com/byzeni/tollgate/compare/v0.3.2...v0.3.3) (2026-12-26)
 
 
